@@ -4,21 +4,282 @@
   "scope": "Публичные сведения об организациях, учреждениях, закупках, бюджетах, статистике, геоданных и официальных документах.",
   "safety": "Не использовать для поиска частных лиц, домашних адресов, паспортных и иных чувствительных идентификаторов. Не использовать утечки и закрытые базы.",
   "sources": [
-    {"id":"wikidata","name":"Wikidata Query Service","url":"https://query.wikidata.org/","category":"knowledge_graph","formats":["JSON","SPARQL"],"integration":"api","adapter":"wikidata","regions":["RU","DONBASS"],"notes":"Рабочий SPARQL-поиск по сущностям организаций; перепроверять первоисточниками."},
-    {"id":"osm","name":"OpenStreetMap / Overpass API","url":"https://www.openstreetmap.org/","category":"geodata","formats":["JSON","Overpass QL"],"integration":"api","adapter":"osm","regions":["RU","DONBASS"],"notes":"Рабочий поиск именованных объектов и организаций по OSM; покрытие зависит от картографирования. Соблюдать публичные лимиты."},
-    {"id":"data_gov_ru","name":"Портал открытых данных РФ","url":"https://data.gov.ru/","category":"open_data","formats":["CSV","JSON","XML"],"integration":"portal","regions":["RU"],"notes":"Каталог наборов; приложение пока не загружает его данные автоматически."},
-    {"id":"rosstat","name":"Росстат — открытые данные","url":"https://rosstat.gov.ru/opendata/","category":"statistics","formats":["CSV","XLSX"],"integration":"portal","regions":["RU"],"notes":"Официальный портал статистики; региональная доступность проверяется по каждому набору."},
-    {"id":"nalog","name":"ФНС — открытые данные","url":"https://www.nalog.gov.ru/opendata/","category":"organizations","formats":["CSV","XML"],"integration":"portal","regions":["RU"],"notes":"Открытые наборы ФНС; массовая выгрузка и условия использования зависят от набора."},
-    {"id":"egrul","name":"ЕГРЮЛ / ЕГРИП","url":"https://egrul.nalog.ru/","category":"organizations","formats":["HTML","XML"],"integration":"portal","regions":["RU"],"notes":"Официальный сервис поиска; не подключён как массовый API-адаптер."},
-    {"id":"zakupki","name":"ЕИС в сфере закупок","url":"https://zakupki.gov.ru/","category":"procurement","formats":["HTML","XML","API"],"integration":"portal","regions":["RU"],"notes":"Публичные сведения о заказчиках и контрактах; API-адаптер ещё не реализован."},
-    {"id":"budget","name":"Единый портал бюджетной системы","url":"https://budget.gov.ru/","category":"budgets","formats":["HTML","XLSX"],"integration":"portal","regions":["RU"],"notes":"Бюджетные показатели и исполнение бюджетов; автоматическая загрузка не реализована."},
-    {"id":"kazna","name":"Федеральное казначейство — открытые данные","url":"https://roskazna.gov.ru/opendata/","category":"budgets","formats":["CSV","XLSX","HTML"],"integration":"portal","regions":["RU"],"notes":"Публичный портал; региональные наборы могут отсутствовать."},
-    {"id":"bus","name":"ГИС ГМУ","url":"https://bus.gov.ru/","category":"institutions","formats":["HTML"],"integration":"portal","regions":["RU"],"notes":"Публичная информация о государственных и муниципальных учреждениях; автоматический адаптер не реализован."},
-    {"id":"fedresurs","name":"Федресурс","url":"https://fedresurs.ru/","category":"organizations","formats":["HTML"],"integration":"portal","regions":["RU"],"notes":"Сообщения организаций; часть функций может требовать регистрации."},
-    {"id":"kad","name":"Картотека арбитражных дел","url":"https://kad.arbitr.ru/","category":"court_documents","formats":["HTML"],"integration":"portal","regions":["RU"],"notes":"Публичные арбитражные документы; приложение не извлекает данные автоматически."},
-    {"id":"pravo","name":"Официальный портал правовой информации","url":"https://pravo.gov.ru/","category":"legal_documents","formats":["HTML","PDF"],"integration":"portal","regions":["RU"],"notes":"Официально опубликованные нормативные акты."},
-    {"id":"publication","name":"Официальное опубликование правовых актов","url":"https://publication.pravo.gov.ru/","category":"legal_documents","formats":["HTML","PDF"],"integration":"portal","regions":["RU"],"notes":"Поиск опубликованных правовых актов; без встроенной загрузки."},
-    {"id":"geonames","name":"GeoNames","url":"https://www.geonames.org/","category":"geodata","formats":["TXT","ZIP"],"integration":"portal","regions":["RU","DONBASS"],"notes":"Географические справочные данные; для веб-сервиса требуется отдельная регистрация."},
-    {"id":"rosstandart","name":"Росстандарт — классификаторы","url":"https://www.rst.gov.ru/","category":"classifiers","formats":["PDF","XLSX"],"integration":"portal","regions":["RU"],"notes":"Проверять актуальность редакции каждого классификатора."}
+    {
+      "id": "wikidata",
+      "name": "Wikidata Query Service",
+      "url": "https://query.wikidata.org/",
+      "category": "knowledge_graph",
+      "formats": [
+        "JSON",
+        "SPARQL"
+      ],
+      "integration": "api",
+      "adapter": "wikidata",
+      "regions": [
+        "RU",
+        "DONBASS"
+      ],
+      "notes": "Рабочий SPARQL-поиск по сущностям организаций; перепроверять первоисточниками.",
+      "license": "CC0",
+      "coverage": "not_verified_by_region"
+    },
+    {
+      "id": "osm",
+      "name": "OpenStreetMap / Overpass API",
+      "url": "https://www.openstreetmap.org/",
+      "category": "geodata",
+      "formats": [
+        "JSON",
+        "Overpass QL"
+      ],
+      "integration": "api",
+      "adapter": "osm",
+      "regions": [
+        "RU",
+        "DONBASS"
+      ],
+      "notes": "Рабочий поиск именованных объектов и организаций по OSM; покрытие зависит от картографирования. Соблюдать публичные лимиты.",
+      "license": "ODbL-1.0",
+      "coverage": "not_verified_by_region"
+    },
+    {
+      "id": "data_gov_ru",
+      "name": "Портал открытых данных РФ",
+      "url": "https://data.gov.ru/",
+      "category": "open_data",
+      "formats": [
+        "CSV",
+        "JSON",
+        "XML"
+      ],
+      "integration": "portal",
+      "regions": [
+        "RU"
+      ],
+      "notes": "Каталог наборов; приложение пока не загружает его данные автоматически.",
+      "license": "check_dataset_terms",
+      "coverage": "dataset_specific"
+    },
+    {
+      "id": "rosstat",
+      "name": "Росстат — открытые данные",
+      "url": "https://rosstat.gov.ru/opendata/",
+      "category": "statistics",
+      "formats": [
+        "CSV",
+        "XLSX"
+      ],
+      "integration": "portal",
+      "regions": [
+        "RU"
+      ],
+      "notes": "Официальный портал статистики; региональная доступность проверяется по каждому набору.",
+      "license": "check_dataset_terms",
+      "coverage": "dataset_specific"
+    },
+    {
+      "id": "nalog",
+      "name": "ФНС — открытые данные",
+      "url": "https://www.nalog.gov.ru/opendata/",
+      "category": "organizations",
+      "formats": [
+        "CSV",
+        "XML"
+      ],
+      "integration": "portal",
+      "regions": [
+        "RU"
+      ],
+      "notes": "Открытые наборы ФНС; массовая выгрузка и условия использования зависят от набора.",
+      "license": "check_dataset_terms",
+      "coverage": "dataset_specific"
+    },
+    {
+      "id": "egrul",
+      "name": "ЕГРЮЛ / ЕГРИП",
+      "url": "https://egrul.nalog.ru/",
+      "category": "organizations",
+      "formats": [
+        "HTML",
+        "XML"
+      ],
+      "integration": "portal",
+      "regions": [
+        "RU"
+      ],
+      "notes": "Официальный сервис поиска; не подключён как массовый API-адаптер.",
+      "license": "check_dataset_terms",
+      "coverage": "dataset_specific"
+    },
+    {
+      "id": "zakupki",
+      "name": "ЕИС в сфере закупок",
+      "url": "https://zakupki.gov.ru/",
+      "category": "procurement",
+      "formats": [
+        "HTML",
+        "XML",
+        "API"
+      ],
+      "integration": "portal",
+      "regions": [
+        "RU"
+      ],
+      "notes": "Публичные сведения о заказчиках и контрактах; API-адаптер ещё не реализован.",
+      "license": "check_dataset_terms",
+      "coverage": "dataset_specific"
+    },
+    {
+      "id": "budget",
+      "name": "Единый портал бюджетной системы",
+      "url": "https://budget.gov.ru/",
+      "category": "budgets",
+      "formats": [
+        "HTML",
+        "XLSX"
+      ],
+      "integration": "portal",
+      "regions": [
+        "RU"
+      ],
+      "notes": "Бюджетные показатели и исполнение бюджетов; автоматическая загрузка не реализована.",
+      "license": "check_dataset_terms",
+      "coverage": "dataset_specific"
+    },
+    {
+      "id": "kazna",
+      "name": "Федеральное казначейство — открытые данные",
+      "url": "https://roskazna.gov.ru/opendata/",
+      "category": "budgets",
+      "formats": [
+        "CSV",
+        "XLSX",
+        "HTML"
+      ],
+      "integration": "portal",
+      "regions": [
+        "RU"
+      ],
+      "notes": "Публичный портал; региональные наборы могут отсутствовать.",
+      "license": "check_dataset_terms",
+      "coverage": "dataset_specific"
+    },
+    {
+      "id": "bus",
+      "name": "ГИС ГМУ",
+      "url": "https://bus.gov.ru/",
+      "category": "institutions",
+      "formats": [
+        "HTML"
+      ],
+      "integration": "portal",
+      "regions": [
+        "RU"
+      ],
+      "notes": "Публичная информация о государственных и муниципальных учреждениях; автоматический адаптер не реализован.",
+      "license": "check_dataset_terms",
+      "coverage": "dataset_specific"
+    },
+    {
+      "id": "fedresurs",
+      "name": "Федресурс",
+      "url": "https://fedresurs.ru/",
+      "category": "organizations",
+      "formats": [
+        "HTML"
+      ],
+      "integration": "portal",
+      "regions": [
+        "RU"
+      ],
+      "notes": "Сообщения организаций; часть функций может требовать регистрации.",
+      "license": "check_dataset_terms",
+      "coverage": "dataset_specific"
+    },
+    {
+      "id": "kad",
+      "name": "Картотека арбитражных дел",
+      "url": "https://kad.arbitr.ru/",
+      "category": "court_documents",
+      "formats": [
+        "HTML"
+      ],
+      "integration": "portal",
+      "regions": [
+        "RU"
+      ],
+      "notes": "Публичные арбитражные документы; приложение не извлекает данные автоматически.",
+      "license": "check_dataset_terms",
+      "coverage": "dataset_specific"
+    },
+    {
+      "id": "pravo",
+      "name": "Официальный портал правовой информации",
+      "url": "https://pravo.gov.ru/",
+      "category": "legal_documents",
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "integration": "portal",
+      "regions": [
+        "RU"
+      ],
+      "notes": "Официально опубликованные нормативные акты.",
+      "license": "check_dataset_terms",
+      "coverage": "dataset_specific"
+    },
+    {
+      "id": "publication",
+      "name": "Официальное опубликование правовых актов",
+      "url": "https://publication.pravo.gov.ru/",
+      "category": "legal_documents",
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "integration": "portal",
+      "regions": [
+        "RU"
+      ],
+      "notes": "Поиск опубликованных правовых актов; без встроенной загрузки.",
+      "license": "check_dataset_terms",
+      "coverage": "dataset_specific"
+    },
+    {
+      "id": "geonames",
+      "name": "GeoNames",
+      "url": "https://www.geonames.org/",
+      "category": "geodata",
+      "formats": [
+        "TXT",
+        "ZIP"
+      ],
+      "integration": "portal",
+      "regions": [
+        "RU",
+        "DONBASS"
+      ],
+      "notes": "Географические справочные данные; для веб-сервиса требуется отдельная регистрация.",
+      "license": "check_dataset_terms",
+      "coverage": "dataset_specific"
+    },
+    {
+      "id": "rosstandart",
+      "name": "Росстандарт — классификаторы",
+      "url": "https://www.rst.gov.ru/",
+      "category": "classifiers",
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "integration": "portal",
+      "regions": [
+        "RU"
+      ],
+      "notes": "Проверять актуальность редакции каждого классификатора.",
+      "license": "check_dataset_terms",
+      "coverage": "dataset_specific"
+    }
   ]
 }
