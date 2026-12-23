@@ -1,0 +1,110 @@
+[
+  {
+    "key": "fias",
+    "name": "Регионы и города (hflabs, на основе ФИАС)",
+    "url": "https://github.com/hflabs/city",
+    "license": "CC BY-SA 4.0",
+    "attribution": "HFLabs, DaData.ru, ФИАС, GeoNames",
+    "coverage": "субъекты и города по состоянию репозитория",
+    "confidence": 0.8
+  },
+  {
+    "key": "settlements_tspur",
+    "name": "Населённые пункты с координатами (ЦПУР, NickyX3)",
+    "url": "https://github.com/NickyX3/russia_settlements",
+    "license": "CC BY-NC-SA 4.0",
+    "attribution": "Минздрав РФ; АНО «ЦПУР»; NickyX3",
+    "coverage": "РФ в трактовке источника, включая Крым, ДНР, ЛНР, Запорожскую и Херсонскую области",
+    "confidence": 0.7
+  },
+  {
+    "key": "rosstat",
+    "name": "ОКТМО (снимок открытых данных Росстата, prog815)",
+    "url": "https://rosstat.gov.ru/opendata/7708234640-oktmo",
+    "license": "Открытые данные Росстата",
+    "attribution": "Росстат; получено через github.com/prog815/oktmo",
+    "coverage": "ОКТМО, все субъекты",
+    "confidence": 0.9
+  },
+  {
+    "key": "geonames",
+    "name": "GeoNames: Донецкая и Луганская области",
+    "url": "https://www.geonames.org/",
+    "license": "CC BY 4.0",
+    "attribution": "GeoNames (через geonamescache)",
+    "coverage": "пункты с населением от 500 чел.",
+    "confidence": 0.6
+  },
+  {
+    "key": "ror",
+    "name": "Research Organization Registry",
+    "url": "https://ror.org/",
+    "license": "CC0 1.0",
+    "attribution": "ROR",
+    "coverage": "организации РФ; Донецк и Луганск по разметке ROR",
+    "confidence": 0.8
+  },
+  {
+    "key": "cbr",
+    "name": "Справочник БИК Банка России (molodsom/bik)",
+    "url": "https://github.com/molodsom/bik",
+    "license": "MIT (репозиторий); сведения Банка России",
+    "attribution": "Банк России; molodsom/bik",
+    "coverage": "участники расчётов с кодом страны RU",
+    "confidence": 0.85
+  },
+  {
+    "key": "wikidata",
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/",
+    "license": "CC0 1.0",
+    "attribution": "Wikidata",
+    "coverage": "РФ (P17=Q159)",
+    "confidence": 0.6
+  },
+  {
+    "key": "osm",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "license": "ODbL 1.0",
+    "attribution": "© участники OpenStreetMap",
+    "coverage": "РФ по границам OSM",
+    "confidence": 0.6
+  },
+  {
+    "key": "fedstat",
+    "name": "ЕМИСС",
+    "url": "https://www.fedstat.ru/",
+    "license": "не установлена",
+    "attribution": "Росстат",
+    "coverage": "-",
+    "confidence": 0.7
+  },
+  {
+    "key": "treasury",
+    "name": "Федеральное казначейство",
+    "url": "https://roskazna.gov.ru/opendata/",
+    "license": "не установлена",
+    "attribution": "Казначейство России",
+    "coverage": "-",
+    "confidence": 0.7
+  },
+  {
+    "key": "eis",
+    "name": "ЕИС закупки",
+    "url": "https://zakupki.gov.ru/",
+    "license": "не установлена",
+    "attribution": "ЕИС",
+    "coverage": "-",
+    "confidence": 0.7
+  },
+  {
+    "key": "datagov",
+    "name": "Портал открытых данных",
+    "url": "https://data.gov.ru/",
+    "license": "не установлена",
+    "attribution": "data.gov.ru",
+    "coverage": "-",
+    "confidence": 0.7
+  }
+]
