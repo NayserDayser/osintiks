@@ -15,6 +15,7 @@ from opentrace.sources.wikidata import WikidataOrganizations
 from opentrace.sources.local_import import load_local_file
 from opentrace.services.exporter import export_csv, export_pdf
 from opentrace.db.database import SessionLocal
+from opentrace.ui.board import InvestigationBoard
 
 STYLE = '''
 QWidget { background:#111827; color:#e5e7eb; font-family:Segoe UI; font-size:10pt; }
@@ -41,7 +42,7 @@ class MainWindow(QMainWindow):
         outer = QHBoxLayout(self.root)
         self.nav = QListWidget()
         self.nav.setFixedWidth(190)
-        for name in ["Dashboard", "Search", "Sources", "Results", "Reports", "Settings", "Activity Log"]:
+        for name in ["Dashboard", "Search", "Sources", "Results", "Reports", "Settings", "Доска", "Activity Log"]:
             self.nav.addItem(QListWidgetItem(name))
         outer.addWidget(self.nav)
         self.pages = QStackedWidget(); outer.addWidget(self.pages, 1)
@@ -51,6 +52,7 @@ class MainWindow(QMainWindow):
         self.pages.addWidget(self.results_page())
         self.pages.addWidget(self.reports_page())
         self.pages.addWidget(self.settings_page())
+        self.pages.addWidget(InvestigationBoard())
         self.pages.addWidget(self.audit_page())
         self.nav.currentRowChanged.connect(self.change_page)
         self.nav.setCurrentRow(0)
@@ -60,7 +62,7 @@ class MainWindow(QMainWindow):
         self.pages.setCurrentIndex(max(0, index))
         if index == 0: self.refresh_dashboard()
         if index == 3: self.refresh_results()
-        if index == 6: self.refresh_audit()
+        if index == 7: self.refresh_audit()
 
     def heading(self, title, subtitle=""):
         box = QVBoxLayout()
