@@ -1,0 +1,30 @@
+name: build
+on: [push, workflow_dispatch]
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.15", architecture: x64}
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+        env: {PYTHONPATH: .}
+      - run: python build.py
+      - run: choco upgrade innosetup -y --no-progress
+      - run: '& "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" installer\opentrace.iss'
+      - name: Install, start, uninstall
+        run: |
+          function Run($f, $a) { $p = Start-Process $f $a -Wait -PassThru; if ($p.ExitCode) { throw "$f : $($p.ExitCode)" } }
+          $app = "$env:LOCALAPPDATA\Programs\OPENTRACE"
+          Run dist\OPENTRACE_Installer.exe "/VERYSILENT"
+          Run "$app\OPENTRACE.exe" "--selftest"
+          Run "$app\OPENTRACE.exe" "--selftest"
+          Run "$app\unins000.exe" "/VERYSILENT"
+          if (!(Test-Path "$env:LOCALAPPDATA\OPENTRACE\data\opentrace.sqlite3")) { throw "data lost" }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: OPENTRACE-Windows
+          path: |
+            dist/OPENTRACE_Installer.exe
+            dist/OPENTRACE/
