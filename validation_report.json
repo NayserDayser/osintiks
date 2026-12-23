@@ -1,0 +1,48 @@
+{
+  "integrity_check": "ok",
+  "foreign_key_errors": 0,
+  "counts": {
+    "regions": 102,
+    "municipalities": 13894,
+    "settlements": 319339,
+    "addresses": 0,
+    "organizations": 3302,
+    "organization_contacts": 2223,
+    "government_entities": 137,
+    "procurements": 0,
+    "statistics": 132480,
+    "classifiers": 172075,
+    "documents": 0,
+    "entity_identifiers": 3439,
+    "geographic_aliases": 1150,
+    "organization_categories": 9,
+    "sources": 12,
+    "dataset_registry": 6,
+    "import_history": 12
+  },
+  "duplicate_source_ids": 0,
+  "missing_provenance": 0,
+  "empty_names": 0,
+  "orphan_identifiers_aliases": 0,
+  "same_name_region_groups": {
+    "settlements": 120959,
+    "organizations": 4
+  },
+  "without_region": {
+    "settlements": 0,
+    "organizations": 52,
+    "government_entities": 8
+  },
+  "cyrillic_search": {
+    "Донецк": 63,
+    "Луганск": 66,
+    "Макеевка": 39,
+    "Горловка": 30,
+    "Мариуполь": 11,
+    "Енакиево": 33,
+    "Харцызск": 19,
+    "Снежное": 19,
+    "Москва": 25
+  },
+  "passed": true
+}

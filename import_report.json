@@ -1,0 +1,176 @@
+{
+  "fias": {
+    "name": "Регионы и города (hflabs, на основе ФИАС)",
+    "status": "ok",
+    "date": "2026-12-23T08:43:12+00:00",
+    "received": 1203,
+    "imported": 1203,
+    "skipped": 0,
+    "errors": 0,
+    "error_samples": [],
+    "coverage": "субъекты и города по состоянию репозитория",
+    "license": "CC BY-SA 4.0",
+    "url": "https://github.com/hflabs/city"
+  },
+  "settlements_tspur": {
+    "name": "Населённые пункты с координатами (ЦПУР, NickyX3)",
+    "status": "ok",
+    "date": "2026-12-23T08:43:13+00:00",
+    "received": 159486,
+    "imported": 159486,
+    "skipped": 0,
+    "errors": 22,
+    "error_samples": [
+      "id=1627: координаты отброшены",
+      "id=2430: координаты отброшены",
+      "id=12142: координаты отброшены",
+      "id=15518: координаты отброшены",
+      "id=21357: координаты отброшены"
+    ],
+    "coverage": "РФ в трактовке источника, включая Крым, ДНР, ЛНР, Запорожскую и Херсонскую области",
+    "license": "CC BY-NC-SA 4.0",
+    "url": "https://github.com/NickyX3/russia_settlements"
+  },
+  "rosstat": {
+    "name": "ОКТМО (снимок открытых данных Росстата, prog815)",
+    "status": "ok",
+    "date": "2026-12-23T08:43:27+00:00",
+    "received": 172075,
+    "imported": 172075,
+    "skipped": 0,
+    "errors": 0,
+    "error_samples": [],
+    "coverage": "ОКТМО, все субъекты",
+    "license": "Открытые данные Росстата",
+    "url": "https://rosstat.gov.ru/opendata/7708234640-oktmo"
+  },
+  "geonames": {
+    "name": "GeoNames: Донецкая и Луганская области",
+    "status": "ok",
+    "date": "2026-12-23T08:43:35+00:00",
+    "received": 555,
+    "imported": 555,
+    "skipped": 0,
+    "errors": 0,
+    "error_samples": [],
+    "coverage": "пункты с населением от 500 чел.",
+    "license": "CC BY 4.0",
+    "url": "https://www.geonames.org/"
+  },
+  "ror": {
+    "name": "Research Organization Registry",
+    "status": "ok",
+    "date": "2026-12-23T08:43:36+00:00",
+    "received": 2293,
+    "imported": 2293,
+    "skipped": 0,
+    "errors": 0,
+    "error_samples": [],
+    "coverage": "организации РФ; Донецк и Луганск по разметке ROR",
+    "license": "CC0 1.0",
+    "url": "https://ror.org/"
+  },
+  "cbr": {
+    "name": "Справочник БИК Банка России (molodsom/bik)",
+    "status": "ok",
+    "date": "2026-12-23T08:43:41+00:00",
+    "received": 1305,
+    "imported": 1146,
+    "skipped": 159,
+    "errors": 0,
+    "error_samples": [],
+    "coverage": "участники расчётов с кодом страны RU",
+    "license": "MIT (репозиторий); сведения Банка России",
+    "url": "https://github.com/molodsom/bik"
+  },
+  "wikidata": {
+    "name": "Wikidata",
+    "status": "failed",
+    "date": "2026-12-23T08:43:42+00:00",
+    "received": 0,
+    "imported": 0,
+    "skipped": 0,
+    "errors": 1,
+    "error_samples": [
+      "ConnectError: [Errno -2] Name or service not known"
+    ],
+    "coverage": "нет данных",
+    "license": "CC0 1.0",
+    "url": "https://www.wikidata.org/"
+  },
+  "osm": {
+    "name": "OpenStreetMap",
+    "status": "failed",
+    "date": "2026-12-23T08:43:42+00:00",
+    "received": 0,
+    "imported": 0,
+    "skipped": 0,
+    "errors": 1,
+    "error_samples": [
+      "ConnectError: [Errno -2] Name or service not known"
+    ],
+    "coverage": "нет данных",
+    "license": "ODbL 1.0",
+    "url": "https://www.openstreetmap.org/copyright"
+  },
+  "fedstat": {
+    "name": "ЕМИСС",
+    "status": "failed",
+    "date": "2026-12-23T08:43:42+00:00",
+    "received": 0,
+    "imported": 0,
+    "skipped": 0,
+    "errors": 1,
+    "error_samples": [
+      "ConnectError: [Errno -2] Name or service not known"
+    ],
+    "coverage": "нет данных",
+    "license": "не установлена",
+    "url": "https://www.fedstat.ru/"
+  },
+  "treasury": {
+    "name": "Федеральное казначейство",
+    "status": "failed",
+    "date": "2026-12-23T08:43:42+00:00",
+    "received": 0,
+    "imported": 0,
+    "skipped": 0,
+    "errors": 1,
+    "error_samples": [
+      "ConnectError: [Errno -2] Name or service not known"
+    ],
+    "coverage": "нет данных",
+    "license": "не установлена",
+    "url": "https://roskazna.gov.ru/opendata/"
+  },
+  "eis": {
+    "name": "ЕИС закупки",
+    "status": "failed",
+    "date": "2026-12-23T08:43:42+00:00",
+    "received": 0,
+    "imported": 0,
+    "skipped": 0,
+    "errors": 1,
+    "error_samples": [
+      "ConnectError: [Errno -2] Name or service not known"
+    ],
+    "coverage": "нет данных",
+    "license": "не установлена",
+    "url": "https://zakupki.gov.ru/"
+  },
+  "datagov": {
+    "name": "Портал открытых данных",
+    "status": "failed",
+    "date": "2026-12-23T08:43:42+00:00",
+    "received": 0,
+    "imported": 0,
+    "skipped": 0,
+    "errors": 1,
+    "error_samples": [
+      "ConnectError: [Errno -2] Name or service not known"
+    ],
+    "coverage": "нет данных",
+    "license": "не установлена",
+    "url": "https://data.gov.ru/"
+  }
+}
