@@ -1,4 +1,4 @@
-"""Поиск публичных организаций и объектов через OpenStreetMap / Overpass."""
+"""Поиск организаций и учреждений через публичный OpenStreetMap / Overpass API."""
 import re
 import httpx
 
@@ -18,9 +18,14 @@ class OpenStreetMapSearch:
         overpass = f"""
         [out:json][timeout:20];
         (
-          node["name"~"{safe}",i];
-          way["name"~"{safe}",i];
-          relation["name"~"{safe}",i];
+          nwr["name"~"{safe}",i]["office"];
+          nwr["name"~"{safe}",i]["amenity"~"^(university|college|school|hospital|clinic|police|fire_station|townhall|courthouse|library|community_centre)$"];
+          nwr["name"~"{safe}",i]["shop"];
+          nwr["name"~"{safe}",i]["craft"];
+          nwr["name"~"{safe}",i]["healthcare"];
+          nwr["name"~"{safe}",i]["government"];
+          nwr["name"~"{safe}",i]["operator"];
+          nwr["name"~"{safe}",i]["brand"];
         );
         out center tags 25;
         """
@@ -38,7 +43,9 @@ class OpenStreetMapSearch:
             object_type = element.get("type", "node")
             object_id = str(element.get("id", ""))
             details = [f"{key}: {value}" for key, value in tags.items()
-                       if key in {"office", "amenity", "shop", "craft", "operator", "brand", "addr:city"}]
+                       if key in {"office", "amenity", "shop", "craft", "healthcare",
+                                  "government", "operator", "brand", "addr:city",
+                                  "website", "contact:website", "wikidata"}]
             results.append({
                 "name": name[:500],
                 "description": "; ".join(details)[:4000],
