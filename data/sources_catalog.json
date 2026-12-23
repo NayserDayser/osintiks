@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "description": "Каталог официальных публичных источников. Ссылки не означают гарантированную доступность массовой выгрузки.",
+  "scope": "Организации, учреждения, закупки, бюджеты, статистика, геоданные и официальные документы.",
+  "safety": "Не использовать для поиска частных лиц, домашних адресов, паспортных и иных чувствительных идентификаторов. Не использовать утечки и закрытые базы.",
+  "sources": [
+    {
+      "id": "data_gov_ru",
+      "name": "Портал открытых данных РФ",
+      "url": "https://data.gov.ru/",
+      "category": "open_data",
+      "regions": [
+        "RU",
+        "DONBASS"
+      ],
+      "formats": [
+        "CSV",
+        "JSON",
+        "XML"
+      ],
+      "access": "public_or_catalog",
+      "notes": "Каталог наборов; доступность и лицензия проверяются отдельно."
+    },
+    {
+      "id": "rosstat",
+      "name": "Росстат — открытые данные",
+      "url": "https://rosstat.gov.ru/opendata/",
+      "category": "statistics",
+      "regions": [
+        "RU",
+        "DONBASS"
+      ],
+      "formats": [
+        "CSV",
+        "XLSX"
+      ],
+      "access": "public_or_catalog",
+      "notes": "Региональные публикации могут быть ограничены или отсутствовать."
+    },
+    {
+      "id": "nalog",
+      "name": "ФНС — открытые данные",
+      "url": "https://www.nalog.gov.ru/opendata/",
+      "category": "organizations",
+      "regions": [
+        "RU",
+        "DONBASS"
+      ],
+      "formats": [
+        "CSV",
+        "XML"
+      ],
+      "access": "public_or_catalog",
+      "notes": "Публичные наборы ФНС; не полная свободная выгрузка реестров."
+    },
+    {
+      "id": "egrul",
+      "name": "ЕГРЮЛ / ЕГРИП",
+      "url": "https://egrul.nalog.ru/",
+      "category": "organizations",
+      "regions": [
+        "RU",
+        "DONBASS"
+      ],
+      "formats": [
+        "HTML",
+        "XML"
+      ],
+      "access": "public_or_catalog",
+      "notes": "Официальный сервис поиска; массовые выгрузки регулируются отдельно."
+    },
+    {
+      "id": "zakupki",
+      "name": "ЕИС в сфере закупок",
+      "url": "https://zakupki.gov.ru/",
+      "category": "procurement",
+      "regions": [
+        "RU",
+        "DONBASS"
+      ],
+      "formats": [
+        "HTML",
+        "XML",
+        "API"
+      ],
+      "access": "public_or_catalog",
+      "notes": "Публичные сведения о заказчиках, закупках и контрактах."
+    },
+    {
+      "id": "budget",
+      "name": "Единый портал бюджетной системы",
+      "url": "https://budget.gov.ru/",
+      "category": "budgets",
+      "regions": [
+        "RU",
+        "DONBASS"
+      ],
+      "formats": [
+        "HTML",
+        "XLSX"
+      ],
+      "access": "public_or_catalog",
+      "notes": "Бюджетные показатели и исполнение бюджетов."
+    },
+    {
+      "id": "kazna",
+      "name": "Федеральное казначейство",
+      "url": "https://roskazna.gov.ru/opendata/",
+      "category": "budgets",
+      "regions": [
+        "RU",
+        "DONBASS"
+      ],
+      "formats": [
+        "CSV",
+        "XLSX",
+        "HTML"
+      ],
+      "access": "public_or_catalog",
+      "notes": "Наборы и региональные разделы могут быть пустыми."
+    },
+    {
+      "id": "bus",
+      "name": "ГИС ГМУ",
+      "url": "https://bus.gov.ru/",
+      "category": "institutions",
+      "regions": [
+        "RU",
+        "DONBASS"
+      ],
+      "formats": [
+        "HTML"
+      ],
+      "access": "public_or_catalog",
+      "notes": "Публичная информация о государственных и муниципальных учреждениях."
+    },
+    {
+      "id": "fedresurs",
+      "name": "Федресурс",
+      "url": "https://fedresurs.ru/",
+      "category": "organizations",
+      "regions": [
+        "RU",
+        "DONBASS"
+      ],
+      "formats": [
+        "HTML"
+      ],
+      "access": "public_or_catalog",
+      "notes": "Юридически значимые сообщения организаций; часть функций может требовать регистрации."
+    },
+    {
+      "id": "kad",
+      "name": "Картотека арбитражных дел",
+      "url": "https://kad.arbitr.ru/",
+      "category": "court_documents",
+      "regions": [
+        "RU",
+        "DONBASS"
+      ],
+      "formats": [
+        "HTML"
+      ],
+      "access": "public_or_catalog",
+      "notes": "Публичные арбитражные документы; анализировать сведения об организациях."
+    },
+    {
+      "id": "pravo",
+      "name": "Официальный портал правовой информации",
+      "url": "https://pravo.gov.ru/",
+      "category": "legal_documents",
+      "regions": [
+        "RU",
+        "DONBASS"
+      ],
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "access": "public_or_catalog",
+      "notes": "Официально опубликованные нормативные акты."
+    },
+    {
+      "id": "publication",
+      "name": "Официальное опубликование правовых актов",
+      "url": "https://publication.pravo.gov.ru/",
+      "category": "legal_documents",
+      "regions": [
+        "RU",
+        "DONBASS"
+      ],
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "access": "public_or_catalog",
+      "notes": "Поиск опубликованных правовых актов."
+    },
+    {
+      "id": "wikidata",
+      "name": "Wikidata Query Service",
+      "url": "https://query.wikidata.org/",
+      "category": "knowledge_graph",
+      "regions": [
+        "RU",
+        "DONBASS"
+      ],
+      "formats": [
+        "JSON",
+        "SPARQL"
+      ],
+      "access": "public_or_catalog",
+      "notes": "Открытые структурированные сведения; перепроверять первоисточниками."
+    },
+    {
+      "id": "osm",
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/",
+      "category": "geodata",
+      "regions": [
+        "RU",
+        "DONBASS"
+      ],
+      "formats": [
+        "PBF",
+        "XML",
+        "API"
+      ],
+      "access": "public_or_catalog",
+      "notes": "Географические объекты; не официальный реестр организаций."
+    },
+    {
+      "id": "geonames",
+      "name": "GeoNames",
+      "url": "https://www.geonames.org/",
+      "category": "geodata",
+      "regions": [
+        "RU",
+        "DONBASS"
+      ],
+      "formats": [
+        "TXT",
+        "ZIP"
+      ],
+      "access": "public_or_catalog",
+      "notes": "Географические названия и справочные данные."
+    },
+    {
+      "id": "rosstandart",
+      "name": "Росстандарт — классификаторы",
+      "url": "https://www.rst.gov.ru/",
+      "category": "classifiers",
+      "regions": [
+        "RU",
+        "DONBASS"
+      ],
+      "formats": [
+        "PDF",
+        "XLSX"
+      ],
+      "access": "public_or_catalog",
+      "notes": "Проверять актуальность редакции каждого классификатора."
+    }
+  ]
+}
