@@ -5,7 +5,7 @@ from pathlib import Path
 from PySide6.QtCore import Qt, QSettings, QUrl
 from PySide6.QtGui import QDesktopServices, QGuiApplication, QPalette
 from PySide6.QtWidgets import (
-    QMainWindow, QWidget, QVBoxLayout, QHBoxLayout, QLabel, QPushButton,
+    QApplication, QMainWindow, QWidget, QVBoxLayout, QHBoxLayout, QLabel, QPushButton,
     QLineEdit, QTableWidget, QTableWidgetItem, QMessageBox, QFileDialog,
     QStackedWidget, QListWidget, QListWidgetItem, QHeaderView, QSpinBox,
     QComboBox
@@ -93,7 +93,7 @@ class MainWindow(QMainWindow):
             is_dark = palette.color(QPalette.ColorRole.Window).value() < 128
             style = DARK_STYLE if is_dark else LIGHT_STYLE
             board_theme = "dark" if is_dark else "light"
-        app = QGuiApplication.instance()
+        app = QApplication.instance()
         if app:
             app.setStyleSheet(style)
         if self.board_window is not None:
